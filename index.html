@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil D R — Product Engineer · OT Security · Cyber-Physical Systems</title>
+  <meta name="description" content="Portfolio of Nikhil D R — product engineer building end-to-end across Rust SDKs, ICS/OT security, Unreal-based cyber-physical simulation, and hardware." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">N</span>
+        <span class="brand-name">nikhil.dr</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#stack">Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="https://www.linkedin.com/in/nikhil-d-r-7n9/" target="_blank" rel="noopener" class="icon-link" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.26zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+        </svg>
+      </a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <span class="theme-icon"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Product Engineer · Parivartan</p>
+          <h1 class="hero-title">
+            I ship <span class="accent">products</span> end-to-end —<br/>
+            across <span class="accent">software, hardware, and the layer in between</span>.
+          </h1>
+          <p class="hero-sub">
+            Rust connector SDKs, PLC emulators, Unreal cyber-physical simulation, DIY CNC,
+            humanoid robotics. I pick up whatever stack the product needs. Currently leading the
+            <a href="#cpe">cyberphysical_engine</a> at Parivartan.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">See projects</a>
+            <a href="mailto:nikhil.dr@parivartan.io" class="btn btn-ghost">Get in touch</a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="dot dot-live"></span> Currently <strong>shipping CPE Sprint 8</strong></div>
+            <div><span class="dot dot-loc"></span> Based in India · Working with Parivartan</div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span></span><span></span><span></span>
+              <em>~/cyberphysical_engine</em>
+            </div>
+            <pre class="terminal-body">
+<span class="c-prompt">$</span> <span class="c-cmd">git log --oneline -5</span>
+<span class="c-hash">cef7cc2</span> fix(blue-team): scope .step CSS
+<span class="c-hash">7fba656</span> spike: silence ConnectionAbortedError
+<span class="c-hash">22b33a1</span> Sprint 8 — network topology + containment
+<span class="c-hash">9af6d7d</span> Sprint 7 — PLC-BLR-01 + PLC-TUR-01 emulators
+<span class="c-hash">4761469</span> docs(studio): PDD v1.0.0 — physics-fidelity pivot
+
+<span class="c-prompt">$</span> <span class="c-cmd">whoami</span>
+nikhil.dr — systems engineer
+role: product engineer
+stack: rust · python · c++ · unreal · plc · hardware
+status: <span class="c-green">online</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <p class="lead">
+          I'm a <strong>product engineer</strong> — I own problems end-to-end and pick up whatever
+          stack the product needs. At Parivartan I shipped a portfolio of Rust compliance connectors
+          for the EBC2 platform, then pivoted into the greenfield cyberphysical_engine where the
+          work spans Modbus, OpenPLC, Unreal Engine, and the physics simulation that ties them
+          together. On the side: a DIY CNC build and earlier humanoid robotics — the same
+          end-to-end instinct, in hardware.
+        </p>
+        <ul class="about-points">
+          <li><strong>What I'm good at:</strong> shipping the whole product — vendor-API connector engineering, PLC/ICS emulation, and bridging physics → visualization semantically (not just streaming coordinates).</li>
+          <li><strong>What I'm learning:</strong> Unreal Engine internals, Open vSwitch for virtual networking, FBX/USD pipelines.</li>
+          <li><strong>How I work:</strong> spec-per-folder discipline, branch off <code>dev</code>, evidence over output — "what's wrong?" beats "what exists?".</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section reveal">
+      <h2 class="section-title">Stack</h2>
+      <div class="stack-grid">
+        <div class="stack-card">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip">Rust</span>
+            <span class="chip">Python</span>
+            <span class="chip">C++</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">PowerShell / Bash</span>
+          </div>
+        </div>
+        <div class="stack-card">
+          <h3>Cyber-Physical / OT</h3>
+          <div class="chips">
+            <span class="chip">OpenPLC</span>
+            <span class="chip">Modbus TCP</span>
+            <span class="chip">Node-RED</span>
+            <span class="chip">PLC emulation</span>
+            <span class="chip">ICS network sim</span>
+            <span class="chip">CVE modeling</span>
+          </div>
+        </div>
+        <div class="stack-card">
+          <h3>Simulation / 3D</h3>
+          <div class="chips">
+            <span class="chip">Unreal Engine</span>
+            <span class="chip">Blender</span>
+            <span class="chip">FBX / USD</span>
+            <span class="chip">UDP bridge</span>
+            <span class="chip">Annotation pipelines</span>
+          </div>
+        </div>
+        <div class="stack-card">
+          <h3>Security / Compliance</h3>
+          <div class="chips">
+            <span class="chip">OAuth2 / SAML / OIDC</span>
+            <span class="chip">Microsoft 365</span>
+            <span class="chip">Keycloak</span>
+            <span class="chip">Okta</span>
+            <span class="chip">SAST / DAST evidence</span>
+            <span class="chip">RBAC audit</span>
+          </div>
+        </div>
+        <div class="stack-card">
+          <h3>DevOps / Infra</h3>
+          <div class="chips">
+            <span class="chip">Docker</span>
+            <span class="chip">VMs</span>
+            <span class="chip">Linux</span>
+            <span class="chip">Git monorepo</span>
+            <span class="chip">CI/CD</span>
+            <span class="chip">Open vSwitch (learning)</span>
+          </div>
+        </div>
+        <div class="stack-card">
+          <h3>Hardware-adjacent</h3>
+          <div class="chips">
+            <span class="chip">GRBL / LinuxCNC</span>
+            <span class="chip">Stepper drivetrains</span>
+            <span class="chip">Mechanical design</span>
+            <span class="chip">CAD workflows</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+      <h2 class="section-title">Projects</h2>
+      <div class="filter-bar" role="tablist" aria-label="Project filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="work">Work</button>
+        <button class="filter" data-filter="personal">Personal</button>
+        <button class="filter" data-filter="active">Active</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project" data-tags="work active" id="cpe">
+          <div class="project-head">
+            <span class="project-tag tag-active">Active</span>
+            <span class="project-tag tag-work">Parivartan</span>
+          </div>
+          <h3>cyberphysical_engine (CPE)</h3>
+          <p class="project-role">Lead engineer · Apr 2026 — present</p>
+          <p>
+            Greenfield cyber-physical simulation platform. Building PLC emulators, ICS network
+            topology, Modbus/UDP bridges, and an Unreal-driven visualization layer where physics
+            semantics — not coordinates — drive what the user sees.
+          </p>
+          <ul class="bullets">
+            <li>Shipped PLC-BLR-01 and PLC-TUR-01 emulators with 3 modeled CVEs</li>
+            <li>Built simulated ICS network topology with working containment</li>
+            <li>Drove physics-fidelity pivot in PDD v1.0.0</li>
+            <li>Pioneered Annotation Engine spec: FBX + JSON sidecar so Modbus coils map to spawn points</li>
+          </ul>
+          <div class="project-stack">
+            <span>Python</span><span>Unreal Engine</span><span>OpenPLC</span><span>Modbus</span><span>Node-RED</span><span>Blender</span>
+          </div>
+        </article>
+
+        <article class="project" data-tags="work">
+          <div class="project-head">
+            <span class="project-tag tag-work">Parivartan</span>
+          </div>
+          <h3>EBC2 Platform — Connector Suite</h3>
+          <p class="project-role">Connector engineer · until Apr 2026</p>
+          <p>
+            Owned 7+ production-grade compliance connectors against the in-house Rust SDK
+            (<code>ConnectorLogic</code>, <code>BaseConnector&lt;T&gt;</code>,
+            <code>EvidenceBuilder</code> → SEAL engine).
+          </p>
+          <ul class="bullets">
+            <li>Microsoft 365 (8/8 live tests), Keycloak (5/5), Okta (4/4), Terraform (5/5)</li>
+            <li>ServiceNow, Jira, GitHub — full base + evidence capabilities</li>
+            <li>Refactored connectors to surface compliance gaps (missing-MFA users, SLA breaches, SAST findings) rather than raw resource dumps</li>
+            <li>Drove toward full-cycle demo: CRXL → Arc → Seal → Core with CRXP packaging</li>
+          </ul>
+          <div class="project-stack">
+            <span>Rust</span><span>OAuth2/SAML</span><span>REST</span><span>Monorepo</span>
+          </div>
+        </article>
+
+        <article class="project" data-tags="personal active">
+          <div class="project-head">
+            <span class="project-tag tag-active">Active</span>
+            <span class="project-tag tag-personal">Personal</span>
+          </div>
+          <h3>DIY CNC Machine</h3>
+          <p class="project-role">Mechanical + firmware build · 2026 —</p>
+          <p>
+            Cartesian X-Y CNC built from scratch. Stability prioritized over speed — heavily
+            grounded cement/PoP bed for damping, 6:1 gear reduction drivetrain, controller-firmware
+            integration is the layer I'm strongest in.
+          </p>
+          <ul class="bullets">
+            <li>Designed drivetrain with 6:1 reduction for torque & rigidity</li>
+            <li>Cement/Plaster-of-Paris base for vibration damping</li>
+            <li>Controller path: GRBL → LinuxCNC eval, microstepping tuning</li>
+          </ul>
+          <div class="project-stack">
+            <span>GRBL</span><span>LinuxCNC</span><span>CAD</span><span>Mechanical</span>
+          </div>
+        </article>
+
+        <article class="project" data-tags="personal">
+          <div class="project-head">
+            <span class="project-tag tag-personal">Personal</span>
+          </div>
+          <h3>Humanoid Robot</h3>
+          <p class="project-role">Multidisciplinary build</p>
+          <p>
+            Earlier humanoid build spanning multiple stacks — mechanical, embedded, and software.
+            <em>Details intentionally light here; ask me directly for the deep dive.</em>
+          </p>
+          <div class="project-stack">
+            <span>Embedded</span><span>Robotics</span><span>Multi-stack</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline" class="section reveal">
+      <h2 class="section-title">Arc</h2>
+      <ol class="timeline">
+        <li>
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <p class="t-date">2026 — present</p>
+            <h4>Cyber-physical engine, ICS & Unreal</h4>
+            <p>Leading CPE. PLC emulators, ICS sim, physics → visualization semantics, Annotation Engine.</p>
+          </div>
+        </li>
+        <li>
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <p class="t-date">Late 2025 — early 2026</p>
+            <h4>EBC2 connector engineering</h4>
+            <p>Rust SDK against M365 / Keycloak / Okta / ServiceNow / Jira / GitHub / Terraform. Compliance-evidence focus.</p>
+          </div>
+        </li>
+        <li>
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <p class="t-date">Ongoing</p>
+            <h4>Hardware side-projects</h4>
+            <p>Personal CNC build, prior humanoid robotics work — the hardware fluency that informs my OT/ICS instincts.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal contact">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="lead">
+        Best way to reach me is email. I'm happy to talk about OT/ICS, Rust SDK design, or
+        Unreal-driven simulation.
+      </p>
+      <div class="contact-grid">
+        <a href="mailto:nikhil.dr@parivartan.io" class="contact-card">
+          <span class="c-label">Work</span>
+          <span class="c-value">nikhil.dr@parivartan.io</span>
+        </a>
+        <a href="mailto:nikhildr8147@gmail.com" class="contact-card">
+          <span class="c-label">Personal</span>
+          <span class="c-value">nikhildr8147@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/nikhil-d-r-7n9/" target="_blank" rel="noopener" class="contact-card">
+          <span class="c-label">LinkedIn</span>
+          <span class="c-value">linkedin.com/in/nikhil-d-r-7n9</span>
+        </a>
+        <div class="contact-card">
+          <span class="c-label">Org</span>
+          <span class="c-value">Parivartan · repository.parivartan.io</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Nikhil D R · <a href="https://www.linkedin.com/in/nikhil-d-r-7n9/" target="_blank" rel="noopener">LinkedIn</a></span>
+      <span class="footer-note">Built as a static single-page site. <a href="#top">Back to top</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
